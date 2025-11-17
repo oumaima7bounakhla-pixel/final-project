@@ -1,6 +1,8 @@
+// Data Structure
 var db = []
 var student = {};
 
+// Create Function
 function AddStudent() {
     
     var FullName = document.getElementById("FullName").value;
@@ -9,6 +11,12 @@ function AddStudent() {
 
     if (!FullName || !EmailAddress || !Score) {
         alert('Please fill all fields!');
+        return;
+    
+    }
+    // condition (0-100)
+    if (Score < 0 || Score > 100) {
+        alert('Score must be between 0 and 100')
         return;
         
     }
@@ -28,7 +36,7 @@ function AddStudent() {
     showData()
     
 }
-
+// Read Function
 function showData() {
 
 document.getElementById("Dataform").innerHTML = ""
@@ -49,12 +57,15 @@ for (var i = 0; i < db.length; i++ ) {
 }
 }
 
+//Delete Function
+
 function deleteStudent(i) {
     db.splice(i,1);
     showData();
     
 }
 
+// Update Function
 function Update(i){
     
     document.getElementById('FullName').value = db[i].FullName;
@@ -66,13 +77,17 @@ function Update(i){
     }
 }
 
+
 function handelUpdate(i){
    
     db[i].FullName = document.getElementById('FullName').value;
     db[i].EmailAddress = document.getElementById('EmailAddress').value;
     db[i].Score = document.getElementById('Score').value;
 
-
+// condition (0-100)
+if (Score < 0 || Score > 100) {
+    alert('Score must be between 0 and 100')
+    return;
     
     document.getElementById('FullName').value = '';
     document.getElementById('EmailAddress').value = '';
@@ -85,6 +100,6 @@ function handelUpdate(i){
     }
     showData();
 }
-
+}
 
 
