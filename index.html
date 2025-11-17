@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<header>
+  <h1>Student Management System</h1>
+</header>
+<body>
+  <section>
+    
+    <input type="text" id="FullName" placeholder="Enter your Name" required>
+    <input type="text" id="EmailAddress" placeholder="Enter your Email" required>
+    <input type="number" id="Score" placeholder="(0-100)">
+    <button type="button" onclick=" AddStudent()" id="Addbtn">Add Student</button>
+    
+  </section>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Full Name</th>
+        <th>Email Address</th>
+        <th>Score</th>
+        <th>Update</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody id="Dataform">
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
